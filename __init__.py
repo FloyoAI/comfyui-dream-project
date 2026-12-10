@@ -20,11 +20,10 @@ from .calculate import *
 from .laboratory import *
 #from .lazyswitches import *
 
-_NODE_CLASSES: List[Type] = [DreamSineWave, DreamLinear, DreamCSVCurve, DreamBeatCurve, DreamFrameDimensions,
+_NODE_CLASSES: List[Type] = [DreamSineWave, DreamLinear, DreamBeatCurve, DreamFrameDimensions,
                              DreamImageMotion, DreamNoiseFromPalette, DreamAnalyzePalette, DreamColorShift,
-                             DreamDirectoryFileCount, DreamFrameCounterOffset, DreamDirectoryBackedFrameCounter,
-                             DreamSimpleFrameCounter, DreamImageSequenceInputWithDefaultFallback,
-                             DreamImageSequenceOutput, DreamCSVGenerator, DreamImageAreaSampler,
+                             DreamFrameCounterOffset, DreamSimpleFrameCounter, DreamImageSequenceInputWithDefaultFallback,
+                             DreamImageSequenceOutput, DreamImageAreaSampler,
                              DreamVideoEncoder, DreamSequenceTweening, DreamSequenceBlend, DreamColorAlign,
                              DreamImageSampler, DreamNoiseFromAreaPalettes,
                              DreamInputString, DreamInputFloat, DreamInputInt, DreamInputText, DreamBigLatentSwitch,
